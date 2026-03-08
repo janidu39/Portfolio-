@@ -1,0 +1,31 @@
+/* ==========================================
+   SCROLL REVEAL ANIMATION STYLES
+   Add these to your existing style.css
+   ========================================== */
+
+/* Initial state - hidden and moved down */
+.reveal-hidden {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.6s ease, transform 0.6s ease;
+}
+
+/* Visible state - fade in and move up */
+.reveal-visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Prevent body scroll when mobile menu is open */
+body.menu-open {
+    overflow: hidden;
+}
+
+/* Active state for navigation links */
+.nav-link.active {
+    color: var(--accent-color);
+}
+
+.nav-link.active::after {
+    width: 100%;
+}
